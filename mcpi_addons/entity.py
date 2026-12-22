@@ -6,7 +6,7 @@
         Tile is dynamically created based on block.py and is used for summoning tile drop entities.
 """
 
-from . import block
+from mcpi.block import Block
 
 
 class Entity:
