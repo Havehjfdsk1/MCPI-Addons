@@ -3,13 +3,13 @@ from base64 import b64encode, b64decode
 from getpass import getuser
 from os.path import exists
 
-from .block import Block
-from .connection import Connection
-from .entity import Entity
-from .event import BlockEvent
-from .PNBT import read_file
-from .util import flatten
-from .vec3 import Vec3
+from mcpi.block import Block
+from mcpi.connection import Connection
+from mcpi.entity import Entity
+from mcpi.event import BlockEvent
+from mcpi.PNBT import read_file
+from mcpi.util import flatten
+from mcpi.vec3 import Vec3
 
 """
     Minecraft Pi low level api v0.1.1 with addons.
