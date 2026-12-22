@@ -1,5 +1,6 @@
 # MCPI Addons
-
+This is my attempt to clean up code because I keep having issues using the python api.
+No ai is used in my botched attempts to make this thing work right (or at least what I think is right) (I am currently learning some python so there will be mistakes)
 A Minecraft Pi Edition: Reborn mod to add more features to the API.
 
 > [!NOTE]
